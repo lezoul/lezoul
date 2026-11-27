@@ -12,12 +12,12 @@ I build end-to-end data projects: data collection, cleaning, analysis, machine l
 | Area | Tools |
 |---|---|
 | Languages | Python, SQL (T-SQL, PL/SQL), R |
-| Data analysis | pandas, NumPy, dplyr, ggplot2, Plotly, hypothesis testing, multivariate analysis |
+| Data analysis and visualization | pandas, NumPy, matplotlib, seaborn, Plotly, dplyr, ggplot2, hypothesis testing, multivariate analysis |
 | Machine learning | scikit-learn, XGBoost, Optuna, PCA (FactoMineR, factoextra), reinforcement learning |
-| Deep learning and GenAI | TensorFlow/Keras, PyTorch, NLP, LLM APIs, RAG, LangChain, LlamaIndex |
+| Deep learning and GenAI | TensorFlow/Keras, PyTorch, NLP, LLM APIs, RAG, LangChain, LlamaIndex, AI automation agents |
 | Data engineering | SQL Server, MongoDB, ETL pipelines, Apache Airflow, web scraping, REST APIs |
-| Big data and cloud | Hadoop (HDFS, MapReduce), Spark, PySpark, Docker, Azure, AWS |
-| BI and reporting | Power BI, Power Query, Excel, Streamlit, Jupyter, R Markdown |
+| Big data and cloud | Hadoop (HDFS, MapReduce), Spark, PySpark, Docker, Azure, Azure Data Lake, AWS |
+| Microsoft and BI | Power BI, Power Query, Power Automate, Microsoft Fabric, Excel, Streamlit, Jupyter, R Markdown |
 | Workflow | Git, GitHub, Jira, Scrum |
 
 ---
