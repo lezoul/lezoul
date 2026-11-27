@@ -1,16 +1,62 @@
-## Hi there 👋
+# Hi, I'm Yacine Lezoul 👋
 
-<!--
-**lezoul/lezoul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Science student at Collège La Cité (Ottawa)** with 8 years of experience as a Data Analyst in retail.
+I build end-to-end data projects: data collection, cleaning, analysis, machine learning and deployment.
 
-Here are some ideas to get you started:
+📍 Ottawa, ON &nbsp;|&nbsp; 🎯 Seeking a **Winter 2027 co-op** in data science or machine learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tech stack
+
+| Area | Tools |
+|---|---|
+| Languages | Python, SQL (T-SQL, PL/SQL), R |
+| Data analysis | pandas, NumPy, dplyr, ggplot2, Plotly, hypothesis testing, multivariate analysis |
+| Machine learning | scikit-learn, XGBoost, Optuna, PCA (FactoMineR, factoextra), reinforcement learning |
+| Deep learning and GenAI | TensorFlow/Keras, PyTorch, NLP, LLM APIs, RAG, LangChain, LlamaIndex |
+| Data engineering | SQL Server, MongoDB, ETL pipelines, Apache Airflow, web scraping, REST APIs |
+| Big data and cloud | Hadoop (HDFS, MapReduce), Spark, PySpark, Docker, Azure, AWS |
+| BI and reporting | Power BI, Power Query, Excel, Streamlit, Jupyter, R Markdown |
+| Workflow | Git, GitHub, Jira, Scrum |
+
+---
+
+## 🚀 Featured projects
+
+| Project | Description | Live demo |
+|---|---|---|
+| [hotel-cancellation-pipeline](https://github.com/lezoul/hotel-cancellation-pipeline) | End-to-end scikit-learn pipeline predicting hotel booking cancellations, with custom transformers, F2-optimized model and prescriptive analysis | [Streamlit app](https://hotel-cancellation-pipeline.streamlit.app) |
+| [projet4-contoso](https://github.com/lezoul/projet4-contoso) | Retail sales, returns and promotions analysis on a data warehouse: Python and SQL Server ETL, hypothesis tests, sales forecasting | [Streamlit app](https://projet4-contoso.streamlit.app) |
+| [hadoop-mapreduce-ventes-multimagasins](https://github.com/lezoul/hadoop-mapreduce-ventes-multimagasins) | Distributed sales processing with Python MapReduce on a 3-container Hadoop cluster (Docker) | [Streamlit app](https://hadoop-mapreduce-ventes-multimagasins.streamlit.app) |
+| [Projet_UA2_ETL](https://github.com/lezoul/Projet_UA2_ETL) | Ethical web scraping of used-vehicle listings from 17 Ottawa-Gatineau dealerships, VIN decoding through the NHTSA API, scheduled collection | |
+| [R_ACP](https://github.com/lezoul/R_ACP) | Standardized PCA in R on the decathlon dataset: component selection, correlation circle, athlete profiles, business recommendations | [Report](https://lezoul.github.io/R_ACP/) |
+| [hotel-booking-eda-r](https://github.com/lezoul/hotel-booking-eda-r) | Exploratory data analysis in R of 119,390 hotel bookings: data quality, missing values, outliers, cancellation factors | |
+
+---
+
+## 💼 Experience
+
+**Data Analyst, retail hypermarkets** (Cevital Group, SARL Liper City, Algeria), 2016-2024
+- Queried and analyzed sales, inventory and product data from SQL Server and SAP tables
+- Built Power BI dashboards and KPI reports for store management and sales teams
+- Automated recurring reporting with Excel, Python and SQL, reducing manual work
+- Supported pricing, assortment and replenishment decisions with data-driven analyses
+- Contributed to reducing known shrinkage from 1.2% to 0.3% of revenue and to improving product availability
+
+---
+
+## 🎓 Education
+
+- **Applied Data Science diploma**, Collège La Cité, Ottawa (expected April 2028)
+- **M.Sc. in Networks and Distributed Systems**, Université d'Oran 1 (2014)
+- **B.Sc. in Computer Science**, Université d'Oran 1 (2012)
+
+🌐 Languages: French, English
+
+---
+
+## 📫 Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-yacine--lezoul-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yacine-lezoul)
+[![Email](https://img.shields.io/badge/Email-lezoul.yacine%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:lezoul.yacine@gmail.com)
