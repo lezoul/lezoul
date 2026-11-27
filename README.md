@@ -12,10 +12,12 @@ I build end-to-end data projects: data collection, cleaning, analysis, machine l
 | Area | Tools |
 |---|---|
 | Languages | Python, SQL (T-SQL, PL/SQL), R |
-| Data analysis and visualization | pandas, NumPy, matplotlib, seaborn, Plotly, dplyr, ggplot2, hypothesis testing, multivariate analysis |
-| Machine learning | scikit-learn, XGBoost, Optuna, PCA (FactoMineR, factoextra), reinforcement learning |
+| Data analysis and visualization | pandas, NumPy, SciPy, statsmodels, matplotlib, seaborn, Plotly, Altair, dplyr, ggplot2, hypothesis testing, multivariate analysis |
+| Machine learning | scikit-learn, XGBoost, Random Forest, time series forecasting (Holt-Winters), PCA (FactoMineR, factoextra), reinforcement learning |
+| Optimization | Optuna (hyperparameter tuning), PuLP (linear optimization), prescriptive analytics |
+| MLOps and model quality | MLflow (experiment tracking, model logging), SHAP (explainability), pytest, Papermill, joblib |
 | Deep learning and GenAI | TensorFlow/Keras, PyTorch, NLP, LLM APIs, RAG, LangChain, LlamaIndex, AI automation agents |
-| Data engineering | SQL Server, MongoDB, ETL pipelines, Apache Airflow, web scraping, REST APIs |
+| Data engineering | SQL Server, SQLAlchemy, MongoDB, ETL pipelines, Apache Airflow, web scraping, REST APIs |
 | Big data and cloud | Hadoop (HDFS, MapReduce), Spark, PySpark, Docker, Azure, Azure Data Lake, AWS |
 | Microsoft and BI | Power BI, Power Query, Power Automate, Microsoft Fabric, Excel, Streamlit, Jupyter, R Markdown |
 | Workflow | Git, GitHub, Jira, Scrum |
@@ -27,7 +29,7 @@ I build end-to-end data projects: data collection, cleaning, analysis, machine l
 | Project | Description | Live demo |
 |---|---|---|
 | [hotel-cancellation-pipeline](https://github.com/lezoul/hotel-cancellation-pipeline) | End-to-end scikit-learn pipeline predicting hotel booking cancellations, with custom transformers, F2-optimized model and prescriptive analysis | [Streamlit app](https://hotel-cancellation-pipeline.streamlit.app) |
-| [projet4-contoso](https://github.com/lezoul/projet4-contoso) | Retail sales, returns and promotions analysis on a data warehouse: Python and SQL Server ETL, hypothesis tests, sales forecasting | [Streamlit app](https://projet4-contoso.streamlit.app) |
+| [projet4-contoso](https://github.com/lezoul/projet4-contoso) | Retail sales, returns and promotions analysis on a data warehouse: SQL Server ETL, hypothesis tests, sales forecasting tracked with MLflow and explained with SHAP, scenario simulator with linear optimization | [Streamlit app](https://projet4-contoso.streamlit.app) |
 | [hadoop-mapreduce-ventes-multimagasins](https://github.com/lezoul/hadoop-mapreduce-ventes-multimagasins) | Distributed sales processing with Python MapReduce on a 3-container Hadoop cluster (Docker) | [Streamlit app](https://hadoop-mapreduce-ventes-multimagasins.streamlit.app) |
 | [Projet_UA2_ETL](https://github.com/lezoul/Projet_UA2_ETL) | Ethical web scraping of used-vehicle listings from 17 Ottawa-Gatineau dealerships, VIN decoding through the NHTSA API, scheduled collection | |
 | [R_ACP](https://github.com/lezoul/R_ACP) | Standardized PCA in R on the decathlon dataset: component selection, correlation circle, athlete profiles, business recommendations | [Report](https://lezoul.github.io/R_ACP/) |
