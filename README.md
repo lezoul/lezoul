@@ -1,5 +1,7 @@
 # Hi, I'm Yacine Lezoul 👋
 
+*From SQL reports to ML apps: 8 years of retail analytics, now building the models behind the answers.*
+
 **Data Science student at Collège La Cité (Ottawa)** with 8 years of experience as a Data Analyst in retail.
 I build end-to-end data projects: data collection, cleaning, analysis, machine learning, NLP and deployment.
 
