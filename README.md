@@ -1,7 +1,7 @@
 # Hi, I'm Yacine Lezoul 👋
 
 **Data Science student at Collège La Cité (Ottawa)** with 8 years of experience as a Data Analyst in retail.
-I build end-to-end data projects: data collection, cleaning, analysis, machine learning and deployment.
+I build end-to-end data projects: data collection, cleaning, analysis, machine learning, NLP and deployment.
 
 📍 Ottawa, ON &nbsp;|&nbsp; 🎯 Seeking a **Winter 2027 co-op** in data science or machine learning
 
@@ -16,7 +16,7 @@ I build end-to-end data projects: data collection, cleaning, analysis, machine l
 | Machine learning | scikit-learn, XGBoost, Random Forest, time series forecasting (Holt-Winters), PCA (FactoMineR, factoextra), reinforcement learning |
 | Optimization | Optuna (hyperparameter tuning), PuLP (linear optimization), prescriptive analytics |
 | MLOps and model quality | MLflow (experiment tracking, model logging), SHAP (explainability), pytest, Papermill, joblib |
-| Deep learning and GenAI | TensorFlow/Keras, PyTorch, NLP, LLM APIs, RAG, LangChain, LlamaIndex, AI automation agents |
+| Deep learning and GenAI | TensorFlow/Keras, PyTorch, autoencoders, NLP (NLTK, TF-IDF, Hugging Face Transformers, BERT embeddings), LLM APIs, RAG, LangChain, LlamaIndex, AI automation agents |
 | Data engineering | SQL Server, SQLAlchemy, MongoDB, ETL pipelines, Apache Airflow, web scraping, REST APIs |
 | Big data and cloud | Hadoop (HDFS, MapReduce), Spark, PySpark, Docker, Azure, Azure Data Lake, AWS |
 | Microsoft and BI | Power BI, Power Query, Power Automate, Microsoft Fabric, Excel, Streamlit, Jupyter, R Markdown |
@@ -28,6 +28,7 @@ I build end-to-end data projects: data collection, cleaning, analysis, machine l
 
 | Project | Description | Live demo |
 |---|---|---|
+| [spam-or-ham](https://github.com/lezoul/spam-or-ham) | NLP spam detection on 5,500 SMS: NLTK preprocessing (negation and emoticon handling), TF-IDF vs BERT embeddings vs autoencoder latent space, 8 classifiers tuned with Optuna on F1/F2/F0.5/recall and tracked with MLflow (best F1 0.97, precision 0.99) | [Streamlit app](LIEN_APP) |
 | [hotel-cancellation-pipeline](https://github.com/lezoul/hotel-cancellation-pipeline) | End-to-end scikit-learn pipeline predicting hotel booking cancellations, with custom transformers, F2-optimized model and prescriptive analysis | [Streamlit app](https://hotel-cancellation-pipeline.streamlit.app) |
 | [projet4-contoso](https://github.com/lezoul/projet4-contoso) | Retail sales, returns and promotions analysis on a data warehouse: SQL Server ETL, hypothesis tests, sales forecasting tracked with MLflow and explained with SHAP, scenario simulator with linear optimization | [Streamlit app](https://projet4-contoso.streamlit.app) |
 | [hadoop-mapreduce-ventes-multimagasins](https://github.com/lezoul/hadoop-mapreduce-ventes-multimagasins) | Distributed sales processing with Python MapReduce on a 3-container Hadoop cluster (Docker) | [Streamlit app](https://hadoop-mapreduce-ventes-multimagasins.streamlit.app) |
