@@ -28,7 +28,7 @@ I build end-to-end data projects: data collection, cleaning, analysis, machine l
 
 | Project | Description | Live demo |
 |---|---|---|
-| [spam-or-ham](https://spam-or-no.streamlit.app/) | NLP spam detection on 5,500 SMS: NLTK preprocessing (negation and emoticon handling), TF-IDF vs BERT embeddings vs autoencoder latent space, 8 classifiers tuned with Optuna on F1/F2/F0.5/recall and tracked with MLflow (best F1 0.97, precision 0.99) | [Streamlit app](LIEN_APP) |
+| [spam-or-ham](https://github.com/lezoul/spam-or-ham) | NLP spam detection on 5,500 SMS: NLTK preprocessing (negation and emoticon handling), TF-IDF vs BERT embeddings vs autoencoder latent space, 8 classifiers tuned with Optuna on F1/F2/F0.5/recall and tracked with MLflow (best F1 0.97, precision 0.99) | [Streamlit app](https://spam-or-no.streamlit.app/) |
 | [hotel-cancellation-pipeline](https://github.com/lezoul/hotel-cancellation-pipeline) | End-to-end scikit-learn pipeline predicting hotel booking cancellations, with custom transformers, F2-optimized model and prescriptive analysis | [Streamlit app](https://hotel-cancellation-pipeline.streamlit.app) |
 | [projet4-contoso](https://github.com/lezoul/projet4-contoso) | Retail sales, returns and promotions analysis on a data warehouse: SQL Server ETL, hypothesis tests, sales forecasting tracked with MLflow and explained with SHAP, scenario simulator with linear optimization | [Streamlit app](https://projet4-contoso.streamlit.app) |
 | [hadoop-mapreduce-ventes-multimagasins](https://github.com/lezoul/hadoop-mapreduce-ventes-multimagasins) | Distributed sales processing with Python MapReduce on a 3-container Hadoop cluster (Docker) | [Streamlit app](https://hadoop-mapreduce-ventes-multimagasins.streamlit.app) |
