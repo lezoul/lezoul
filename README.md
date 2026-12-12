@@ -18,8 +18,8 @@ I build end-to-end data projects: data collection, cleaning, analysis, machine l
 | Machine learning | scikit-learn, XGBoost, Random Forest, anomaly detection (Isolation Forest, Z-Score/IQR rules), clustering (K-means, hierarchical clustering with Ward), time series forecasting (Holt-Winters), PCA (FactoMineR, factoextra), reinforcement learning |
 | Optimization | Optuna (hyperparameter tuning), PuLP (linear optimization), prescriptive analytics |
 | MLOps and model quality | MLflow (experiment tracking, model logging, model registry), SHAP (explainability), pytest, Papermill, joblib |
-| Deep learning and GenAI | TensorFlow/Keras, PyTorch, autoencoders, NLP (NLTK, TF-IDF, Hugging Face Transformers, BERT embeddings), LLM APIs, RAG, LangChain, LlamaIndex, AI automation agents |
-| Data engineering | SQL Server, SQLAlchemy, MongoDB, ETL pipelines, Apache Airflow, web scraping, REST APIs |
+| Deep learning and GenAI | TensorFlow/Keras, PyTorch, autoencoders, NLP (NLTK, TextBlob, TF-IDF, sentiment analysis, Hugging Face Transformers, BERT embeddings), LLM APIs, RAG, LangChain, LlamaIndex, AI automation agents |
+| Data engineering | SQL Server, SQLAlchemy, MongoDB, ETL pipelines, data validation and quality, Apache Airflow, web scraping, REST APIs |
 | Big data and cloud | Databricks (serverless, Unity Catalog, Delta tables, AI/BI dashboards), Medallion architecture, Hadoop (HDFS, MapReduce), Spark, PySpark (window functions), Docker, Azure, Azure Data Lake, AWS |
 | Microsoft and BI | Power BI, Power Query, Power Automate, Microsoft Fabric, Excel, Streamlit, Jupyter, R Markdown |
 | Workflow | Git, GitHub, Jira, Scrum |
@@ -31,6 +31,7 @@ I build end-to-end data projects: data collection, cleaning, analysis, machine l
 | Project | Description | Live demo |
 |---|---|---|
 | [spam-or-ham](https://github.com/lezoul/spam-or-ham) | NLP spam detection on 5,500 SMS: NLTK preprocessing (negation and emoticon handling), TF-IDF vs BERT embeddings vs autoencoder latent space, 8 classifiers tuned with Optuna on F1/F2/F0.5/recall and tracked with MLflow (best F1 0.97, precision 0.99) | [Streamlit app](https://spam-or-no.streamlit.app/) |
+| [Hotel-Rideau](https://github.com/lezoul/Hotel-Rideau) | ETL pipeline on hotel customer reviews: rule-based validation (emails, phones, dates, ranges), cleaning with a rejection log, correlation heatmaps, French sentiment analysis with TextBlob-fr including irony correction (rating-sentiment correlation 0.68 to 0.87), and targeting of 26 loyal but dissatisfied customers | [Streamlit app](https://hotel-rideau.streamlit.app/) |
 | [hotel-cancellation-pipeline](https://github.com/lezoul/hotel-cancellation-pipeline) | End-to-end scikit-learn pipeline predicting hotel booking cancellations, with custom transformers, F2-optimized model and prescriptive analysis | [Streamlit app](https://hotel-cancellation-pipeline.streamlit.app) |
 | [Detection_Fraude_Databricks](https://github.com/lezoul/Detection_Fraude_Databricks) | Credit card fraud detection on Databricks with 1.85M transactions: Medallion pipeline (Bronze, Silver, Gold) in PySpark with Unity Catalog, sliding-window behavioral features per card, Z-Score/IQR rules vs Isolation Forest vs XGBoost tuned with Optuna and tracked with MLflow, champion model registered in Unity Catalog, risk scoring and AI/BI dashboard (on unseen 2020 data, XGBoost catches 92.5% of frauds with PR-AUC 0.89) | |
 | [projet4-contoso](https://github.com/lezoul/projet4-contoso) | Retail sales, returns and promotions analysis on a data warehouse: SQL Server ETL, hypothesis tests, sales forecasting tracked with MLflow and explained with SHAP, scenario simulator with linear optimization | [Streamlit app](https://projet4-contoso.streamlit.app) |
